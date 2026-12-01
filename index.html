@@ -260,8 +260,8 @@ var tab="home",stamp="duty",view=new Date();view.setDate(1);
 
 /* ---------- Exchange rates: robot values (updated by rates.json when hosted) ---------- */
 var HOUSES=[
- {id:"almulla",name:"Al Mulla",bdt:403.044,src:{bn:"রোবট · ১০ নভেম্বর, রাত ১০টা",en:"Robot · 10 Nov, 10 pm"}},
- {id:"muzaini",name:"Al Muzaini",bdt:399.249,src:{bn:"রোবট · ১০ নভেম্বর, রাত ১০টা",en:"Robot · 10 Nov, 10 pm"}},
+ {id:"almulla",name:"Al Mulla",bdt:405.852,src:{bn:"রোবট · ১ ডিসেম্বর, সকাল ১০টা",en:"Robot · 1 Dec, 10 am"}},
+ {id:"muzaini",name:"Al Muzaini",bdt:400,src:{bn:"রোবট · ১ ডিসেম্বর, সকাল ১০টা",en:"Robot · 1 Dec, 10 am"}},
  {id:"bec",name:"BEC",bdt:null},{id:"lulu",name:"LuLu",bdt:null},{id:"city",name:"City Intl.",bdt:null}];
 
 /* ---------- Trusted links (official / well-known sites only) ---------- */
@@ -304,7 +304,7 @@ var CTY={
   doc:{bn:"কাতার আইডি (QID)",en:"Qatar ID (QID)"},law:{bn:"কাতারের শ্রম আইন ১৪/২০০৪ (অন্তত ৩ সপ্তাহের মূল বেতন)",en:"Qatar Labour Law 14/2004 (minimum 3 weeks' basic pay)"},sb:{bn:"শেষ মাসের মূল বেতন (Basic)",en:"Last basic monthly salary"},
   grat:function(y,sal){return y*21*(sal/30);},resign:function(){return 1;},gmin:1,
   emerg:[["999",{bn:"পুলিশ / অ্যাম্বুলেন্স / ফায়ার",en:"Police / Ambulance / Fire"}]],
-  emb:[],mail:"mission.doha@mofa.gov.bd",indeed:"qa",
+  emb:[["+974 33662000",{bn:"দূতাবাস হটলাইন",en:"Embassy hotline"}]],mail:"mission.doha@mofa.gov.bd",indeed:"qa",
   gov:[{i:"👷",c:"c2",n:"Ministry of Labour",u:"https://www.mol.gov.qa/",bn:"শ্রম মন্ত্রণালয় — চুক্তি ও অভিযোগ",en:"Ministry of Labour — contracts and complaints"},{i:"📱",c:"c3",n:"MOI / Metrash",u:"https://portal.moi.gov.qa/",bn:"আইডি, ভিসা — মেট্রাশ অ্যাপ",en:"ID and visa — Metrash app"},{i:"🏛️",c:"c1",n:"Hukoomi",u:"https://hukoomi.gov.qa/",bn:"কাতার সরকারের অফিসিয়াল পোর্টাল",en:"Official Qatar government portal"}]},
  BH:{flag:"🇧🇭",bn:"বাহরাইন",en:"Bahrain",cur:"BHD",dec:3,c:{bn:"দিনার",en:"BD",hi:"दीनार",ur:"دینار",ne:"दिनार"},days:30,ot:1.25,
   doc:{bn:"সিপিআর (CPR)",en:"CPR (ID card)"},law:{bn:"বাহরাইনের শ্রম আইন ৩৬/২০১২ (২০২৪ থেকে SIO পরিশোধ করে)",en:"Bahrain Labour Law 36/2012 (paid by SIO since 2024)"},sb:{bn:"শেষ মাসের বেতন",en:"Last monthly salary"},
@@ -314,7 +314,7 @@ var CTY={
   gov:[{i:"👷",c:"c2",n:"LMRA",u:"https://www.lmra.gov.bh/",bn:"ওয়ার্ক পারমিট ও শ্রম বাজার কর্তৃপক্ষ",en:"Work permits — Labour Market Regulatory Authority"},{i:"🤝",c:"c1",n:"SIO",u:"https://www.sio.gov.bh/",bn:"সামাজিক বীমা — চাকরি শেষের পাওনা",en:"Social Insurance — end-of-service pay"},{i:"🏛️",c:"c3",n:"bahrain.bh",u:"https://www.bahrain.bh/",bn:"বাহরাইন সরকারের অফিসিয়াল পোর্টাল",en:"Official Bahrain government portal"}]}};
 var CTY_ORDER=["SA","AE","KW","QA","BH"];
 /* Market rate: 1 USD in each currency (robot keeps this fresh; these are the fallback values). */
-var USD={"KWD":0.310638,"SAR":3.75,"AED":3.6725,"QAR":3.64,"BHD":0.376,"BDT":124.258644,"INR":93.929192,"PKR":276.541346,"NPR":150.276886};
+var USD={"KWD":0.312476,"SAR":3.75,"AED":3.6725,"QAR":3.64,"BHD":0.376,"BDT":125.590468,"INR":92.384846,"PKR":276.761271,"NPR":147.809663};
 function C(){return CTY[D.country]||CTY.KW;}
 function cname(){var c=C();return isBn()?c.bn:c.en;}
 function cur(){var c=C();return c.c[D.lang||"bn"]||c.c.en;}
