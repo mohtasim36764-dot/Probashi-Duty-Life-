@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:38:16.348Z",
+  "updated": "2026-12-27T18:22:44.226Z",
   "reference": {
     "BDT": 400.79,
     "INR": 298.1875,
@@ -29,7 +29,7 @@
       "name": "Al Mulla Exchange",
       "url": "https://www.almullaexchange.com/",
       "rates": {
-        "BDT": 403.979358,
+        "BDT": 401.051625,
         "INR": 296.507146,
         "PKR": 898.000602,
         "NPR": 475.01425,
@@ -37,7 +37,7 @@
         "LKR": 1065.00809,
         "EGP": 168.491997
       },
-      "at": "2026-12-27T11:38:16.348Z"
+      "at": "2026-12-27T18:22:44.226Z"
     },
     "muzaini": {
       "name": "Al Muzaini Exchange",
